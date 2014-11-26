@@ -51,24 +51,8 @@ documentView.setText(span, true); // Set to `true` to enable justification
 ```
 
 ##ArticleBuilder
+ArticleBuilder is a class that builds spanned documents and enables multiple Spans to be set at once to the last inserted text. In order to use ArticleBuilder, you must import `com.text.demo.helper#ArticleBuilder`.
 ```java
-/*
- * Class that builds spanned documents and enables multiple Spans to be set at once
- * to the last inserted text
- */
-
-// Helper class; NOT required for DocumentView
-class ArticleBuilder extends SpannableStringBuilder {
-    public ArticleBuilder append(CharSequence text, boolean newline, Object ... spans){
-        int start = this.length();
-        this.append(Html.fromHtml("<p>" + text + "</p>" + (newline ? "<br>" : "")));
-        for(Object span : spans) {
-            this.setSpan(span, start, this.length(), Spanned.SPAN_INCLUSIVE_EXCLUSIVE);
-        }
-        return this;
-    }
-}
-
 // NOTE: ArticleBuilder is NOT required for DocumentView to work.
 //       It is just a helper class I made to make it easier to add
 //       multiple spans to a certain text.
