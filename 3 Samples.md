@@ -1,4 +1,3 @@
-#Samples
 The following examples should show you to setup your code.
 
 ##DocumentLayout

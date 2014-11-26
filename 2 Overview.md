@@ -1,4 +1,3 @@
-# Overview
 The following examples should show you how to setup the files. The goal is the select the correct layout for use with `DocumentView`.
 
 ## Available Layouts for DocumentView
