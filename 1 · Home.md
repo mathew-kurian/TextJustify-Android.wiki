@@ -8,4 +8,4 @@ There are two (2) major classes used layout the text in `DocumentView`. These cl
     - `SpannedDocumentLayout`
         - Optimized for formatted text with Spannables
 
-The [Overview](https://github.com/bluejamesbond/TextJustify-Android/wiki/2-Overview) section will describe the pros and cons in more detail.
+The [Overview](https://github.com/bluejamesbond/TextJustify-Android/wiki/2-%C2%B7-Overview) section will describe the pros and cons in more detail.
