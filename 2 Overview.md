@@ -48,8 +48,7 @@ The following files are optional and are primarily used by the demo application.
     - `MyQuoteSpan.java`
     - `TestActivity.java`
     - `Utils.java`
-    - `TestList.java`
-        - ***EntryPoint***
+    - `TestList.java` - ***EntryPoint***
 - **`com.text.demo.test`**
     - `ChineseCharacterTest.java`
     - `FormattedTextTest.java`
