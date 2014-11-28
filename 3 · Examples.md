@@ -5,7 +5,7 @@ DocumentLayout will render plain text efficiently.
 
 ###XML
 ```xml
-<com.text.DocumentView
+<com.bluejamesbond.text.DocumentView
     android:layout_width="fill_parent"
     android:layout_height="fill_parent"/>
 ```

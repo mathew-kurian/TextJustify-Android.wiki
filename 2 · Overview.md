@@ -18,10 +18,10 @@ There will be improvements to both the classes in the future; but for now there 
 ## Required Files / Packages
 The following files are to be copied into your application for full functionality.
 
-- **`com.text.hypen`**
+- **`com.bluejamesbond.text.hypen`**
     - `Hyphenator.java`
     - `HyphenPattern.java`
-- **`com.text.style`**
+- **`com.bluejamesbond.text.style`**
     - `CenterSpan.java`
     - `Direction.java`
     - `DirectionSpan.java`
@@ -30,7 +30,7 @@ The following files are to be copied into your application for full functionalit
     - `RightSpan.java`
     - `TextAlignment.java`
     - `TextAlignmentSpan.java`
-- **`com.text`**
+- **`com.bluejamesbond.text`**
     - `Console.java`
     - `DocumentLayout.java`
     - `DocumentView.java`
@@ -40,7 +40,7 @@ The following files are to be copied into your application for full functionalit
 ## Optional Files / Packages
 The following files are optional and are primarily used by the demo application.
 
-- **`com.text.demo.helper`**
+- **`com.bluejamesbond.text.demo.helper`**
     - `ArticleBuilder.java`
     - `FontsOverride.java`
     - `MyLeadingMarginSpan2.java`
@@ -48,7 +48,7 @@ The following files are optional and are primarily used by the demo application.
     - `TestActivity.java`
     - `Utils.java`
     - `TestList.java` - ***EntryPoint***
-- **`com.text.demo.test`**
+- **`com.bluejamesbond.text.demo.test`**
     - `ChineseCharacterTest.java`
     - `FormattedTextTest.java`
     - `LeadingMarginSpan2Test.java`
