@@ -4,7 +4,8 @@ The following examples should show you to setup your code.
 DocumentLayout will render plain text efficiently.
 
 ###XML
-```xml<com.bluejamesbond.text.DocumentView xmlns:document="http://schemas.android.com/apk/res-auto"
+```xml
+<com.bluejamesbond.text.DocumentView xmlns:document="http://schemas.android.com/apk/res-auto"
     android:layout_width="fill_parent"
     android:layout_height="wrap_content"
 
