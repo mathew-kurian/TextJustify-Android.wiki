@@ -1,1 +1,1 @@
- Copyright © 2012-2014 TextJustify-Android
+ Copyright © 2012-2015 TextJustify-Android
