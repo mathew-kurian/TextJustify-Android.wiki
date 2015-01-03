@@ -41,6 +41,8 @@ documentView.setText("Insert your text here", true); // Set to `true` to enable 
 ```
 
 ##SpannedDocumentLayout
+
+###XML
 ```xml
 <com.bluejamesbond.text.DocumentView xmlns:document="http://schemas.android.com/apk/res-auto"
     android:layout_width="fill_parent"
@@ -65,9 +67,6 @@ documentView.setText("Insert your text here", true); // Set to `true` to enable 
     document:textSubpixel="true"
     document:textTypefacePath="fonts/helvetica.ttf" />
 ```
-
-###XML
-Currently, no way to create a DocumentView with a SpannedDocumentLayout using XML.
 
 ###Java
 The following example will create a `DocumentView` and set some features such as padding and typeface
