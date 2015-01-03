@@ -9,7 +9,6 @@ DocumentLayout will render plain text efficiently.
     xmlns:document="http://schemas.android.com/apk/res-auto"
     android:layout_width="fill_parent"
     android:layout_height="wrap_content"
-
     document:antialias="true"
     document:hypen="-"
     document:lineHeightMultiplier="2.0"
@@ -21,10 +20,11 @@ DocumentLayout will render plain text efficiently.
     document:paddingRight="10dp"
     document:paddingTop="10dp"
     document:text="@string/xml_test_data"
-    document:textColor="@android:color/holo_blue_bright"
+    document:textAlignment="justified"
+    document:textColor="@android:color/white"
     document:textFormat="plain"
     document:textSize="12sp"
-    document:textStyle="bold|strikeThrough|underline|plain"
+    document:textStyle="bold|strikeThrough|underline"
     document:textSubpixel="true"
     document:textTypefacePath="fonts/helvetica.ttf"
     document:wordSpacingMultiplier="5.0" />
