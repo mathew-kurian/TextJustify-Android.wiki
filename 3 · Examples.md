@@ -9,7 +9,6 @@ DocumentLayout will render plain text efficiently.
     android:layout_width="fill_parent"
     android:layout_height="wrap_content"
     document:antialias="true"
-    document:hypen="-"
     document:lineHeightMultiplier="2.0"
     document:maxLines="100"
     document:offsetX="10dp"
