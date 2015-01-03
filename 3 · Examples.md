@@ -39,6 +39,9 @@ documentView.getDocumentLayoutParams().setTextAlignment(TextAlignment.JUSTIFIED)
 documentView.setText("Insert your text here", true); // Set to `true` to enable justification
 ```
 
+###Hyphenator 
+Please refer to [HyphenatorTest.java](https://github.com/bluejamesbond/TextJustify-Android/blob/master/sample/src/main/java/com/bluejamesbond/text/sample/test/HyphenatedTest.java#L46-L56).
+
 ##SpannedDocumentLayout
 
 ###XML
