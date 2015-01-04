@@ -26,7 +26,8 @@ DocumentLayout will render plain text efficiently.
     document:textStyle="bold|strikeThrough|underline"
     document:textSubpixel="true"
     document:textTypefacePath="fonts/helvetica.ttf"
-    document:wordSpacingMultiplier="5.0" />
+    document:wordSpacingMultiplier="5.0"
+    document:cacheConfig="auto_quality" />
 ```
 
 ###Java
@@ -67,7 +68,8 @@ Please refer to [HyphenatorTest.java](https://github.com/bluejamesbond/TextJusti
     document:textSize="12sp"
     document:textStyle="bold|strikeThrough|underline"
     document:textSubpixel="true"
-    document:textTypefacePath="fonts/helvetica.ttf" />
+    document:textTypefacePath="fonts/helvetica.ttf"
+    document:cacheConfig="auto_quality" />
 ```
 
 ###Java
