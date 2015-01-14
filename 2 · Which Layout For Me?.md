@@ -3,7 +3,7 @@ The following examples should show you how to setup the files. The goal is the s
 ## Available Layouts for DocumentView
 There will be improvements to both the classes in the future; but for now there are pros and cons for using each.
 
-###DocumentLayout 
+###StringDocumentLayout
 #####► `DocumentView.PLAIN_TEXT`
 - [ ] Spannable support
 - [ ] RTL support
