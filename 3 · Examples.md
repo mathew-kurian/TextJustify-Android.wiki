@@ -1,7 +1,7 @@
 The following examples should show you to setup your code.
 
-##DocumentLayout
-DocumentLayout will render plain text efficiently.
+##StringDocumentLayout
+StringDocumentLayout will render plain text efficiently.
 
 ###XML
 ```xml
